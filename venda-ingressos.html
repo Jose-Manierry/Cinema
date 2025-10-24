@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Venda de Ingressos</title>
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+</head>
+<body>
+
+  <div class="container">
+    <h2 class="text-primary mb-4">Venda de Ingressos</h2>
+
+    <form id="formIngresso" class="card p-4 shadow">
+      <div class="row g-3">
+        <div class="col-md-5">
+          <label>Sessão</label>
+          <select id="sessao" class="form-select"></select>
+        </div>
+        <div class="col-md-3">
+          <label>Nome do Cliente</label>
+          <input id="cliente" class="form-control" required>
+        </div>
+        <div class="col-md-2">
+          <label>CPF</label>
+          <input id="cpf" class="form-control" required>
+        </div>
+        <div class="col-md-2">
+          <label>Assento</label>
+          <input id="assento" class="form-control" required>
+        </div>
+        <div class="col-md-3">
+          <label>Pagamento</label>
+          <select id="pagamento" class="form-select">
+            <option>Cartão</option>
+            <option>Pix</option>
+            <option>Dinheiro</option>
+          </select>
+        </div>
+      </div>
+
+      <button class="btn btn-success mt-4">Confirmar Venda</button>
+    </form>
+  </div>
+
+  <script src="js/ingressos.js"></script>
+</body>
+</html>

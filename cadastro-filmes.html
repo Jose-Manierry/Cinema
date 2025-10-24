@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Cadastro de Filmes</title>
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark mb-4">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">🎬 DevCine</a>
+      <div class="collapse navbar-collapse">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="cadastro-filmes.html">Filmes</a></li>
+          <li class="nav-item"><a class="nav-link" href="cadastro-salas.html">Salas</a></li>
+          <li class="nav-item"><a class="nav-link" href="cadastro-sessoes.html">Sessões</a></li>
+          <li class="nav-item"><a class="nav-link" href="venda-ingressos.html">Ingressos</a></li>
+          <li class="nav-item"><a class="nav-link" href="sessoes.html">Listar Sessões</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container">
+    <h2 class="mb-4 text-primary">Cadastro de Filmes</h2>
+
+    <form id="formFilme" class="card p-4 shadow">
+      <div class="row g-3">
+        <div class="col-md-4">
+          <label class="form-label">Título</label>
+          <input type="text" id="titulo" class="form-control" required>
+        </div>
+        <div class="col-md-3">
+          <label class="form-label">Gênero</label>
+          <input type="text" id="genero" class="form-control" required>
+        </div>
+        <div class="col-md-3">
+          <label class="form-label">Classificação</label>
+          <select id="classificacao" class="form-select">
+            <option>Livre</option>
+            <option>10 anos</option>
+            <option>12 anos</option>
+            <option>14 anos</option>
+            <option>16 anos</option>
+            <option>18 anos</option>
+          </select>
+        </div>
+        <div class="col-md-2">
+          <label class="form-label">Duração (min)</label>
+          <input type="number" id="duracao" class="form-control" required>
+        </div>
+        <div class="col-md-12">
+          <label class="form-label">Descrição</label>
+          <textarea id="descricao" class="form-control" rows="2"></textarea>
+        </div>
+        <div class="col-md-3">
+          <label class="form-label">Data de Estreia</label>
+          <input type="date" id="estreia" class="form-control" required>
+        </div>
+      </div>
+
+      <button type="submit" class="btn btn-success mt-4">Salvar Filme</button>
+    </form>
+  </div>
+
+  <script src="js/filmes.js"></script>
+</body>
+</html>

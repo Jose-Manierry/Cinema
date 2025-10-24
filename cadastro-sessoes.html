@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Cadastro de Sessões</title>
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+</head>
+<body>
+
+  <div class="container">
+    <h2 class="text-primary mb-4">Cadastro de Sessões</h2>
+
+    <form id="formSessao" class="card p-4 shadow">
+      <div class="row g-3">
+        <div class="col-md-4">
+          <label>Filme</label>
+          <select id="filme" class="form-select"></select>
+        </div>
+        <div class="col-md-3">
+          <label>Sala</label>
+          <select id="sala" class="form-select"></select>
+        </div>
+        <div class="col-md-3">
+          <label>Data e Hora</label>
+          <input id="dataHora" type="datetime-local" class="form-control">
+        </div>
+        <div class="col-md-2">
+          <label>Preço</label>
+          <input id="preco" type="number" class="form-control">
+        </div>
+        <div class="col-md-2">
+          <label>Idioma</label>
+          <select id="idioma" class="form-select">
+            <option>Dublado</option>
+            <option>Legendado</option>
+          </select>
+        </div>
+        <div class="col-md-2">
+          <label>Formato</label>
+          <select id="formato" class="form-select">
+            <option>2D</option>
+            <option>3D</option>
+          </select>
+        </div>
+      </div>
+
+      <button class="btn btn-success mt-4">Salvar Sessão</button>
+    </form>
+  </div>
+
+  <script src="js/sessoes.js"></script>
+</body>
+</html>
